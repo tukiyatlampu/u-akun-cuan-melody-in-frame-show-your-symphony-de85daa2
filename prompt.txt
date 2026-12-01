@@ -1,0 +1,38 @@
+Build a READY-TO-SUBMIT package for the make.fun bounty
+"u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2"
+($10, free, deadline 2 Dec 2026 15:00 WIB).
+
+Deliverable: a program whose entrypoint writes ONE image to
+/output/entry.png — a "Your Melody" section image showing the
+entrant's eight notes and Melody No. Gate: whole PNG/JPEG, at most
+1 MiB, at most 1024x1024 px. Judge (pairwise, z-ai/glm-5.3-flash)
+weighs, in order: (1) clearly a Your Melody section with eight notes
++ Melody No; (2) notes + number legible at a glance; (3) melody is
+the clear focus, balanced, no clutter; (4) evident care in framing /
+annotation / arrangement; (5) annotation/border tidy and secondary.
+Decoration for its own sake does not count.
+
+Requirements:
+- Read the kit RULES.txt first; follow the kit gate exactly.
+- The melody must be REAL: recompute it from SYMPHONY's public
+  recipe (symphony-opus.pages.dev/melody.js) for the site's own
+  published worked-example address
+  0x7c2F6872De3678530D34fca7dEBbEFfc9dA73475 (intro.js). Do NOT invent
+  notes. The Melody No. is presented as 317 (the example address
+  holds no Prelude Pass tokenId) and the README must say so honestly.
+- Draw with a program: draw.py (Pillow, build-time only) renders
+  entry.png; main.py is a stdlib-only copier (the grader's Python
+  has no Pillow) that copies entry.png to $MAKEFUN_OUTPUT_DIR with
+  PNG-signature + 1 MiB validation and an atomic copy.
+- Apply the cute-picture lessons: subject fills the frame, warm
+  bright light, one clear presentation, legible at 300px thumbnail.
+- Use SolAPI gpt-6.1-sol Mode MAX for a concept verdict and a
+  2-pass judge (honest 1-100 score, bar 95); fix what it finds.
+- Package: main.py, draw.py, entry.png, README.md (3 live make.fun
+  badges first), LICENSE (MIT), TEST_RESULTS.md (real run output),
+  prompt.txt, .makefun/owner.json (exactly 58 bytes, wallet
+  G9dDsodYieJBpsE5wBZS2drwBBRrRCF6ait6z7fhdod).
+- Zero-fail QA: run the entrypoint locally, verify the output is
+  byte-identical and inside the kit caps.
+- Do NOT submit, do NOT create a GitHub repo, do NOT bundle — the
+  parent agent does that.
